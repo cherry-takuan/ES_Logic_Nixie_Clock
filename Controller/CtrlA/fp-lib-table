@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Capacitor_Trimmer") (type "KiCad") (uri "${KIPRJMOD}/Capacitor_Trimmer.pretty") (options "") (descr ""))
+)

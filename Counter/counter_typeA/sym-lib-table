@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "NixieClock") (type "KiCad") (uri "C:/Users/Cherry/Nextcloud4/EEE/Nixie_Clock/NixieClock.kicad_sym") (options "") (descr ""))
+)
